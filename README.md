@@ -3,9 +3,8 @@ A dynamic and interactive Power BI report built using SQL and Power BI to analyz
 
 ## Business Problem
 
-
 ## Project Objective
-The purpose of this project is to analyze hospital patient admission pattern, department referral, waiting time and patient satisfaction in order to identify operational bottleneck understand patient experience and provide data driven insight for improving hospital efficiency and service quality. 
+The purpose of this project is to analyze Amazon delivery data to evaluate delivery performance efficiency, identify factors contributing to delivery delays, analyze delivery agent, weather, traffic, and location-based performance, and discover opportunities to improve delivery performance and customer satisfaction.
 
 ## 🛠️ Teck Stack
 - 📊 Microsoft Excel — Data Analysis & Dashboard Creation
