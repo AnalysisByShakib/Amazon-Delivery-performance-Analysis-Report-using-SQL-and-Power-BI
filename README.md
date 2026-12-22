@@ -1,5 +1,5 @@
 # Amazon Delivery performance Analysis Report using SQL & Power-BI
-
+A dynamic and interactive Power BI report built using SQL and Power BI to analyze delivery performance, and generate actionable insights for data-driven decision making.
 
 ## Business Problem
 
