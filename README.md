@@ -17,7 +17,27 @@ key analysis questions:
 - How does delivery time change by order date? (Day)
   
 2. Delivery Agent Analusis
-  - 
+- What is the average rating of delivery agents?
+- Which Age delivery agents have the highest ratings?
+- What is the Average Agent Rating by Area?
+- Does agent age show any relationship with delivery time?
+- Which Agent Age Group perform best in traffic?
+- Which Age delivery agents handle the most orders?
+
+3. Weather and Traffic Analysis
+- Which vehicle types have the longest delivery times during different traffic conditions?
+- Which traffic conditions are associated with longer delivery times?
+- What is the average delivery time under different weather conditions?
+- Which vehicle types perform best under different weather conditions?
+- How does delivery delay percentage vary across different areas under Jam traffic?
+
+4. Location Based Delivery Analysis
+- Which areas have the highest number of deliveries?
+- Which areas have the longest average delivery time?
+- How does delivery performance differ between urban and other areas?
+- Which vehicle type performs best in different areas by Delivery time?
+- How does delivery performance differ in traffic and area?
+
 ## Project Objective
 The purpose of this project is to analyze Amazon delivery data to evaluate delivery performance efficiency, identify factors contributing to delivery delays, analyze delivery agent, weather, traffic, and location-based performance, and discover opportunities to improve delivery performance and customer satisfaction.
 
