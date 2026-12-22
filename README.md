@@ -16,7 +16,7 @@ key analysis questions:
 - Which time of day has the longest delivery time?
 - How does delivery time change by order date? (Day)
   
-  2. Delivery Agent Analusis
+2. Delivery Agent Analusis
   - 
 ## Project Objective
 The purpose of this project is to analyze Amazon delivery data to evaluate delivery performance efficiency, identify factors contributing to delivery delays, analyze delivery agent, weather, traffic, and location-based performance, and discover opportunities to improve delivery performance and customer satisfaction.
