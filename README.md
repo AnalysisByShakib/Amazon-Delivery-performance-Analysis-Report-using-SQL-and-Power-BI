@@ -4,7 +4,7 @@ A dynamic and interactive Power BI report built using SQL and Power BI to analyz
 ## Business Problem
 The amazon delivery logistic management want to analyze delivery operations to evaluate delivery performance, delivery agent efficiency and the impact of weather traffic and location conditions.
 
-key analysis questions:
+key Analysis Questions:
 1. Delivery Performance Analysis
 - What is the total number of orders?
 - what is the average delivery time?
