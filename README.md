@@ -42,10 +42,8 @@ key Analysis Questions:
 The purpose of this project is to analyze Amazon delivery data to evaluate delivery performance efficiency, identify factors contributing to delivery delays, analyze delivery agent, weather, traffic, and location-based performance, and discover opportunities to improve delivery performance and customer satisfaction.
 
 ## 🛠️ Teck Stack
+- 
 - 📊 Microsoft Excel — Data Analysis & Dashboard Creation
-- 🧹 Power Query  — Data cleaning and transformation
-- 🔄 Power Pivot — Data Modeling and Relationship Management
-- 📈 Pivot Tables — Data Summarization and Analysis
 - 📉 Excel Charts & Visualizations  — Data Visualization and KPI Reporting
 - 🎯 KPIs & Interactive Dashboard
 
