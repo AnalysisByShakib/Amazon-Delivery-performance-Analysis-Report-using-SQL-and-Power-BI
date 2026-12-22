@@ -16,7 +16,7 @@ key Analysis Questions:
 - Which time of day has the longest delivery time?
 - How does delivery time change by order date? (Day)
   
-2. Delivery Agent Analusis
+2. Delivery Agent Analysis
 - What is the average rating of delivery agents?
 - Which Age delivery agents have the highest ratings?
 - What is the Average Agent Rating by Area?
