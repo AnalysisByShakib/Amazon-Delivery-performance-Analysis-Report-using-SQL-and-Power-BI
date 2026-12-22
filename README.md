@@ -5,12 +5,19 @@ A dynamic and interactive Power BI report built using SQL and Power BI to analyz
 The amazon delivery logistic management want to analyze delivery operations to evaluate delivery performance, delivery agent efficiency and the impact of weather traffic and location conditions.
 
 key analysis questions:
-1. Delivery performance analysis
+1. Delivery Performance Analysis
 - What is the total number of orders?
 - what is the average delivery time?
 - What percentage of deliveries are completed on time?
 - How many deliveries are delayed?
-- 
+- How many deliveriese are on time or delayed by category?
+- Which vehicle has the highest delivery?
+- Which time of day  has the highest delivery volume? (Hour)
+- Which time of day has the longest delivery time?
+- How does delivery time change by order date? (Day)
+  
+  2. Delivery Agent Analusis
+  - 
 ## Project Objective
 The purpose of this project is to analyze Amazon delivery data to evaluate delivery performance efficiency, identify factors contributing to delivery delays, analyze delivery agent, weather, traffic, and location-based performance, and discover opportunities to improve delivery performance and customer satisfaction.
 
