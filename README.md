@@ -57,6 +57,11 @@ The dataset used in this project was sourced from a publicly available YouTube t
 
 ## Key Features & Insights
 📌  KPIs
+- Total Order= 43739
+- Average Delivery Time = 124.9
+- On Time Delivery Percentage = 10.8%
+- Delayed Order = 39.01k
+- Average Agent Rating = 4.63
 
 
 🔍 Key Insights
