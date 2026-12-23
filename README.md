@@ -64,7 +64,7 @@ The dataset used in this project was sourced from a publicly available YouTube t
 - Average Agent Rating = 4.6
 
 
-🔍 Key Insights
+## 🔍 Key Insights
 # Delivery performance report page 1
 89.2% deliveries are delayed.
 Grocery have 0 delayed delivery apart from this, all other categoriese are delayed including electronincs which has the 
@@ -77,7 +77,7 @@ delivery time
 Thursday and Tuesday have the (lowest) almost same 120 minutes delivery time and Wednesday has the highest
 delivery time 131 minutes.
   
-#  Delivery Agent Performance report page 2
+##  Delivery Agent Performance report page 2
 41-50 Agent Age Group have the highest average customer rating of 6.00, 21-30 have 4.67 , 15-20 have 4.62 mid average 
 customer rating while 31-40 have the lowest average customer rating of 4.59.
 Delivery agents aged 21–30 handle the highest number of orders (21,725), followed by the 31–40 age group with 19,787
@@ -91,7 +91,7 @@ group at 90.24).
 Medium Traffic: The 15-20 age group perform best with an average delivery time of 109.54 minutes.
 Unknown Traffic: The age group 41-50 perform best with an average delivery time of 113.99 minutes.
 
-# Weather and Traffic Analysis report page 3
+## Weather and Traffic Analysis report page 3
 Motorcycles have the highest average delivery time in different weather conditions whereas scooters and vans have 
 the lowest
 Jam Traffic is assosiated with longer Average delivery time by 147.78 minutes.
@@ -100,7 +100,7 @@ All vehicles perform best in sunny weather with scooter performimg best average 
 Jam traffic causes several delays regardless of the area, with over 84% deliveries delayed in every category and 91% in 
 total orders.
 
-# Location-Based Delivery Analysis report page 4
+## Location-Based Delivery Analysis report page 4
 The Metropolitian area has the highest number of deliveries by 32698 and the lowest by 152 in semi-urban.
 The semi-urban area has the highest average delivery time by 238 minutes and metropolitian area 129 minutes whereas 
 the other area has lowest 104 minutes.
@@ -109,7 +109,7 @@ indicating that delivery performance needs the most improvement in these areas.
 Scooter and van performs best in all areas.
 Jam traffic has the highest average delivery time in all area while low traffic has the lowest.
 
-# Business Recommendation
+## Business Recommendation
 - The company should improve delivery performance across all product categories and investigate the root causes of frequent
 delays in the affected categories. Additionally, it should optimize delivery operations during peak hours and on days 
 with higher delay rates. Allocating more delivery partners during these periods could help reduce delivery delays and
