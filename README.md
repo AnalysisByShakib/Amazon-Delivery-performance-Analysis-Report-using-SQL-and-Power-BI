@@ -48,9 +48,9 @@ The purpose of this project is to analyze Amazon delivery data to evaluate deliv
 - 📁 **Microsoft Excel** – Data Inspection & Preliminary Analysis.
 
 ## Data Source 
-The Hospital emergency room data csv dataset used in the dashboard contains 9216 rows and 12 columns these columns are:
+The Amazon delivery csv dataset used in the dashboard contains 43739 rows and 16 columns these columns are:
 
-Patient Id, Patient Admission Date,	Patient First Inital,	Patient Last Name,	Patient Gender,	Patient Age,	Patient Race,	Department Referral,	Patient Admission Flag,	Patient Satisfaction Score,	Patient Waittime,	Patient Admission Flag
+
 
 The dataset used in this project was sourced from a publicly available YouTube tutorial and is used for educational and portfolio purposes. It contains  Hospital emergency room information, which was analyzed using Microsoft Excel to identify patient experience and satisfaction, generate key business insights.
 
