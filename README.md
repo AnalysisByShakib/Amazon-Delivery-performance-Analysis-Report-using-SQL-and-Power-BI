@@ -61,25 +61,73 @@ The dataset used in this project was sourced from a publicly available YouTube t
 - Average Delivery Time = 124.9
 - On Time Delivery Percentage = 10.8%
 - Delayed Order = 39.01k
-- Average Agent Rating = 4.63
+- Average Agent Rating = 4.6
 
 
 🔍 Key Insights
-# Dashboard 1
-- The hospital handled 9216 patients of 4612 were admitted resulting in a display admission rate of 50%  this indicates the patient admission represents a substancial part of the hospital workload.
-- The highest number of patient admissions occurs at 11 PM (436 patients), while the lowest number of admissions occurs at 10 AM (349 patients).
-- The admission rise from 431 in february to 988 in april then the admission reach value of 1024 in august before declining to 464 in november.
-- General practice account for 1840 patients while orthopedic accounts for 995 however the largest category is None, with 5400 patients and renal 86 only.
-- Patients in the 0-15 min waiting time group have the highest satisfaction score of 5.3 , patients waiting time 16-30 min and 31-45 min have lower displayed score of 4.9 however 40-60 min group has a score of 5.0 slightly higher than the two middle group. therefor the relationship is not perfectly linear but shorter wait time associate with the higher patient satisfaction.
-- The 60-79 age group has the lowest satisfaction score of 4.8, age group 0-59 have satisfaction score 5.0 to 5.1.
+# Delivery performance report page 1
+89.2% deliveries are delayed.
+Grocery have 0 delayed delivery apart from this, all other categoriese are delayed including electronincs which has the 
+highest delayed delivery  2720.
+Motorcycle has the highest delivery 25527 and van has the lowest delivery 3558 whereas bycycle has only 15 delivery.
+21(9) o clock has the highest delivery 4663 and 0(12) o clock has lowest dlivery 429 and 91 delivery which have NULL 
+order-hour
+20(8) o clock has the highest average delivery time 148 minutes and 9 o clock in the morning has the lowest average 
+delivery time
+Thursday and Tuesday have the (lowest) almost same 120 minutes delivery time and Wednesday has the highest
+delivery time 131 minutes.
   
-# Dashboard 2
-- Renal has the lowest waiting time at 34.7 min , Neurology has the highest waiting time at 36.8 min ,followed by Physiotherapy at 36.6 min.
-- Renal has the highest admission rate at 53.5% while general practice has the lowest at 48.2%
-- Gastroenterology has the highest satisfaction score at 5.8 while renal has the lowest at 4.6 and neurology has 5.3 highlighting an opportunity to investigate differences in patients satisfaction.
+#  Delivery Agent Performance report page 2
+41-50 Agent Age Group have the highest average customer rating of 6.00, 21-30 have 4.67 , 15-20 have 4.62 mid average 
+customer rating while 31-40 have the lowest average customer rating of 4.59.
+Delivery agents aged 21–30 handle the highest number of orders (21,725), followed by the 31–40 age group with 19,787
+orders. Together, these two age groups account for the majority of delivery operations. In contrast, agents aged 41–50
+handle only 53 orders, indicating very limited participation in delivery activities.
+All four areas have the almost same rating semi_urban = 4.49 , metropolitian = 4.62 , other = 4.66, urban = 4.66 there
+is a minor diffrence 0.17 among them.
+Jam Traffic: The 15-20 age group perform best with an average delivery time of 129.50.
+Low Trafic: The 15-20 age group perform best with n average delivery time of 87.88 minutes (closely followed by 21-30 age 
+group at 90.24).
+Medium Traffic: The 15-20 age group perform best with an average delivery time of 109.54 minutes.
+Unknown Traffic: The age group 41-50 perform best with an average delivery time of 113.99 minutes.
 
-# Hospital recommendation
+# Weather and Traffic Analysis report page 3
+Motorcycles have the highest average delivery time in different weather conditions whereas scooters and vans have 
+the lowest
+Jam Traffic is assosiated with longer Average delivery time by 147.78 minutes.
+Cloudy has the highest average delivery time by 138 minutes while sunny has the lowes by 103 minutes.
+All vehicles perform best in sunny weather with scooter performimg best average delivery time by 91 minutes.
+Jam traffic causes several delays regardless of the area, with over 84% deliveries delayed in every category and 91% in 
+total orders.
 
+# Location-Based Delivery Analysis report page 4
+The Metropolitian area has the highest number of deliveries by 32698 and the lowest by 152 in semi-urban.
+The semi-urban area has the highest average delivery time by 238 minutes and metropolitian area 129 minutes whereas 
+the other area has lowest 104 minutes.
+Metropolitan areas record the highest number of delayed deliveries (29,724), significantly exceeding on-time deliveries,
+indicating that delivery performance needs the most improvement in these areas.
+Scooter and van performs best in all areas.
+Jam traffic has the highest average delivery time in all area while low traffic has the lowest.
+
+# Business Recommendation
+- The company should improve delivery performance across all product categories and investigate the root causes of frequent
+delays in the affected categories. Additionally, it should optimize delivery operations during peak hours and on days 
+with higher delay rates. Allocating more delivery partners during these periods could help reduce delivery delays and
+improve overall customer satisfaction.
+
+- The company should prioritize delivery operations by assigning more delivery partners from 21-40 age group brcause they 
+handle the majority of orders and perform well and also they should monitor ccustomer ratings to maintain consistent 
+quality and improve overall delivery performance. 
+
+- The company should prioritize scooters and vans for deliveries, especially in sunny or favourable weather conditions and 
+implement a dynamic delivery management system that adjust vehicle allocation and delivery shedules based on traffic and 
+weather condition also during jam traffic the company should allocate additional delivery resources, provide realistic
+delivery time estimates, and optimize delivery routes to reduce delays.
+
+- The company should prioritize improving delivery operations in metropolitan areas, Since metropolitan areas handle the
+highest order volume and have the most delayed deliveries because of the jam traffic so special attention should be given
+to jam traffic conditions.The company should also improve delivery capacity in semi-urban areas to reduce their 
+exceptionally high average delivery time.
 
 ## Screenshots
 
