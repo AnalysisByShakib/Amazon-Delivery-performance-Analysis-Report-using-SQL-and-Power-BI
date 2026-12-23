@@ -50,7 +50,7 @@ The purpose of this project is to analyze Amazon delivery data to evaluate deliv
 ## Data Source 
 The Amazon delivery csv dataset used in the dashboard contains 43739 rows and 16 columns these columns are:
 
-
+Order_ID,	Agent_Age,	Agent_Rating,	Store_Latitude,	Store_Longitude,	Drop_Latitude,	Drop_Longitude,	Order_Date,	Order_Time,	Pickup_Time, Weather,	Traffic, Vehicle, Area, Delivery_Time,	Category.
 
 The dataset used in this project was sourced from a publicly available YouTube tutorial and is used for educational and portfolio purposes. It contains  Hospital emergency room information, which was analyzed using Microsoft Excel to identify patient experience and satisfaction, generate key business insights.
 
