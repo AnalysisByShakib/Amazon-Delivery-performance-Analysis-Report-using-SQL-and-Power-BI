@@ -52,7 +52,7 @@ The Amazon delivery csv dataset used in the dashboard contains 43739 rows and 16
 
 Order_ID,	Agent_Age,	Agent_Rating,	Store_Latitude,	Store_Longitude,	Drop_Latitude,	Drop_Longitude,	Order_Date,	Order_Time,	Pickup_Time, Weather,	Traffic, Vehicle, Area, Delivery_Time,	Category.
 
-The dataset used in this project was sourced from kaggle and is used for educational and portfolio purposes. It contains Amazon delivery  information, which was analyzed using SQL to evaluate Amazon's delivery performance and generate key business insights.
+The dataset used in this project was sourced from kaggle and is used for educational and portfolio purposes. It contains Amazon delivery  information, which was analyzed using SQL and visualized through Power BI. to evaluate Amazon's delivery performance and generate key business insights.
 
 
 ## Key Features & Insights
