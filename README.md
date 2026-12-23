@@ -110,21 +110,21 @@ indicating that delivery performance needs the most improvement in these areas.
 - Jam traffic has the highest average delivery time in all area while low traffic has the lowest.
 
 ## Business Recommendation
-- The company should improve delivery performance across all product categories and investigate the root causes of frequent
+- The amazon delivery logistic management should improve delivery performance across all product categories and investigate the root causes of frequent
 delays in the affected categories. Additionally, it should optimize delivery operations during peak hours and on days 
 with higher delay rates. Allocating more delivery partners during these periods could help reduce delivery delays and
 improve overall customer satisfaction.
 
-- The company should prioritize delivery operations by assigning more delivery partners from 21-40 age group brcause they 
+- The amazon delivery logistic management should prioritize delivery operations by assigning more delivery partners from 21-40 age group brcause they 
 handle the majority of orders and perform well and also they should monitor ccustomer ratings to maintain consistent 
 quality and improve overall delivery performance. 
 
-- The company should prioritize scooters and vans for deliveries, especially in sunny or favourable weather conditions and 
+- The amazon delivery logistic management should prioritize scooters and vans for deliveries, especially in sunny or favourable weather conditions and 
 implement a dynamic delivery management system that adjust vehicle allocation and delivery shedules based on traffic and 
 weather condition also during jam traffic the company should allocate additional delivery resources, provide realistic
 delivery time estimates, and optimize delivery routes to reduce delays.
 
-- The company should prioritize improving delivery operations in metropolitan areas, Since metropolitan areas handle the
+- The amazon delivery logistic management should prioritize improving delivery operations in metropolitan areas, Since metropolitan areas handle the
 highest order volume and have the most delayed deliveries because of the jam traffic so special attention should be given
 to jam traffic conditions.The company should also improve delivery capacity in semi-urban areas to reduce their 
 exceptionally high average delivery time.
