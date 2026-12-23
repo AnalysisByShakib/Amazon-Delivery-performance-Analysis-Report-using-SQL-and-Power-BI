@@ -66,48 +66,48 @@ The dataset used in this project was sourced from a publicly available YouTube t
 
 ## 🔍 Key Insights
 ## Delivery performance report page 1
-89.2% deliveries are delayed.
-Grocery have 0 delayed delivery apart from this, all other categoriese are delayed including electronincs which has the 
+- 89.2% deliveries are delayed.
+- Grocery have 0 delayed delivery apart from this, all other categoriese are delayed including electronincs which has the 
 highest delayed delivery  2720.
-Motorcycle has the highest delivery 25527 and van has the lowest delivery 3558 whereas bycycle has only 15 delivery.
-21(9) o clock has the highest delivery 4663 and 0(12) o clock has lowest dlivery 429 and 91 delivery which have NULL 
+- Motorcycle has the highest delivery 25527 and van has the lowest delivery 3558 whereas bycycle has only 15 delivery.
+- 21(9) o clock has the highest delivery 4663 and 0(12) o clock has lowest dlivery 429 and 91 delivery which have NULL 
 order-hour
-20(8) o clock has the highest average delivery time 148 minutes and 9 o clock in the morning has the lowest average 
+- 20(8) o clock has the highest average delivery time 148 minutes and 9 o clock in the morning has the lowest average 
 delivery time
-Thursday and Tuesday have the (lowest) almost same 120 minutes delivery time and Wednesday has the highest
+- Thursday and Tuesday have the (lowest) almost same 120 minutes delivery time and Wednesday has the highest
 delivery time 131 minutes.
   
 ##  Delivery Agent Performance report page 2
-41-50 Agent Age Group have the highest average customer rating of 6.00, 21-30 have 4.67 , 15-20 have 4.62 mid average 
-customer rating while 31-40 have the lowest average customer rating of 4.59.
-Delivery agents aged 21–30 handle the highest number of orders (21,725), followed by the 31–40 age group with 19,787
+- 41-50 Agent Age Group have the highest average customer rating of 6.00, 21-30 have 4.67 , 15-20 have 4.62 mid average 
+- customer rating while 31-40 have the lowest average customer rating of 4.59.
+- Delivery agents aged 21–30 handle the highest number of orders (21,725), followed by the 31–40 age group with 19,787
 orders. Together, these two age groups account for the majority of delivery operations. In contrast, agents aged 41–50
 handle only 53 orders, indicating very limited participation in delivery activities.
-All four areas have the almost same rating semi_urban = 4.49 , metropolitian = 4.62 , other = 4.66, urban = 4.66 there
+- All four areas have the almost same rating semi_urban = 4.49 , metropolitian = 4.62 , other = 4.66, urban = 4.66 there
 is a minor diffrence 0.17 among them.
-Jam Traffic: The 15-20 age group perform best with an average delivery time of 129.50.
+- Jam Traffic: The 15-20 age group perform best with an average delivery time of 129.50.
 Low Trafic: The 15-20 age group perform best with n average delivery time of 87.88 minutes (closely followed by 21-30 age 
 group at 90.24).
 Medium Traffic: The 15-20 age group perform best with an average delivery time of 109.54 minutes.
 Unknown Traffic: The age group 41-50 perform best with an average delivery time of 113.99 minutes.
 
 ## Weather and Traffic Analysis report page 3
-Motorcycles have the highest average delivery time in different weather conditions whereas scooters and vans have 
+- Motorcycles have the highest average delivery time in different weather conditions whereas scooters and vans have 
 the lowest
-Jam Traffic is assosiated with longer Average delivery time by 147.78 minutes.
-Cloudy has the highest average delivery time by 138 minutes while sunny has the lowes by 103 minutes.
-All vehicles perform best in sunny weather with scooter performimg best average delivery time by 91 minutes.
-Jam traffic causes several delays regardless of the area, with over 84% deliveries delayed in every category and 91% in 
+- Jam Traffic is assosiated with longer Average delivery time by 147.78 minutes.
+- Cloudy has the highest average delivery time by 138 minutes while sunny has the lowes by 103 minutes.
+- All vehicles perform best in sunny weather with scooter performimg best average delivery time by 91 minutes.
+- Jam traffic causes several delays regardless of the area, with over 84% deliveries delayed in every category and 91% in 
 total orders.
 
 ## Location-Based Delivery Analysis report page 4
-The Metropolitian area has the highest number of deliveries by 32698 and the lowest by 152 in semi-urban.
-The semi-urban area has the highest average delivery time by 238 minutes and metropolitian area 129 minutes whereas 
+- The Metropolitian area has the highest number of deliveries by 32698 and the lowest by 152 in semi-urban.
+- The semi-urban area has the highest average delivery time by 238 minutes and metropolitian area 129 minutes whereas 
 the other area has lowest 104 minutes.
-Metropolitan areas record the highest number of delayed deliveries (29,724), significantly exceeding on-time deliveries,
+- Metropolitan areas record the highest number of delayed deliveries (29,724), significantly exceeding on-time deliveries,
 indicating that delivery performance needs the most improvement in these areas.
-Scooter and van performs best in all areas.
-Jam traffic has the highest average delivery time in all area while low traffic has the lowest.
+- Scooter and van performs best in all areas.
+- Jam traffic has the highest average delivery time in all area while low traffic has the lowest.
 
 ## Business Recommendation
 - The company should improve delivery performance across all product categories and investigate the root causes of frequent
