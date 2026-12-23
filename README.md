@@ -133,3 +133,4 @@ exceptionally high average delivery time.
 https://github.com/AnalysisByShakib/Amazon-Delivery-performance-Analysis-Report-using-SQL-and-Power-BI/commit/f59b6e474962d61cc6111bf6d7ed6ec9dcb01c45
 
 ## Business Impact
+Amazon's delivery logistics management can use these insights and recommendations to improve delivery efficiency, reduce operational delays, optimize delivery operations, enhance customer satisfaction, and make data-driven decisions.
